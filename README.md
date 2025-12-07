@@ -1,2 +1,2 @@
 # llm-noteguide
-Using LLMs to improve learning through dialectic methods
+An obsidian plugin using Gemini to improve learning through dialectic methods
