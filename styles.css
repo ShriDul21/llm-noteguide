@@ -1,0 +1,63 @@
+/* Scrollable container that hosts the rendered markdown */
+.ai-output-wrapper {
+    width: 100%;
+    height: 250px;
+    overflow: auto;
+    margin-top: 10px;
+    padding: 10px;
+
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 6px;
+
+    background-color: var(--background-primary);
+    scrollbar-gutter: stable;
+}
+
+/* Inner markdown content */
+.ai-output {
+    font-size: var(--font-ui-small);
+    line-height: 1.5;
+    
+}
+.ai-output-wrapper,
+.ai-output {
+    user-select: text;        /* allow selection */
+    -webkit-user-select: text; /* for Electron/Chromium */
+    -moz-user-select: text;
+    -ms-user-select: text;
+}
+
+
+/* Optional: Better formatting for code blocks */
+.ai-output pre {
+    background-color: var(--background-primary-alt);
+    padding: 10px;
+    border-radius: 6px;
+}
+
+/* Optional: Headings spacing */
+.ai-output h1,
+.ai-output h2,
+.ai-output h3 {
+    margin-top: 1em;
+}
+
+/* AI Send Button */
+.ai-send-button {
+    display: block;
+    width: 100%;
+    margin-top: 10px;
+
+    /* Optional: rounded corners */
+    border-radius: 6px;
+
+    /* Optional: smooth transitions */
+    transition: background 0.2s ease-out, opacity 0.2s ease-out;
+}
+
+/* Disabled state */
+.ai-send-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+

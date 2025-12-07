@@ -1,0 +1,11 @@
+{
+	"id": "noteguide",
+	"name": "NoteGuide",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "NoteGuide: A dialectic guide to improve learning through questioning.",
+	"author": "Obsidian",
+	"authorUrl": "https://obsidian.md",
+	"fundingUrl": "https://obsidian.md/pricing",
+	"isDesktopOnly": false
+}
